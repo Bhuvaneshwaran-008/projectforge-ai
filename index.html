@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProjectForge AI - From Idea to Build-Ready Project</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <meta name="description" content="Convert any raw project idea into a complete, build-ready engineering blueprint with AI.">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<!-- ── Navbar ── -->
+<nav class="navbar">
+  <a href="#" class="navbar-brand" onclick="App.showView('landingView')">
+    <div class="logo-icon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+      </svg>
+    </div>
+    <span>ProjectForge</span>&nbsp;<span style="color:#06b6d4">AI</span>
+  </a>
+  <div class="navbar-status">
+    <div class="status-dot {{ 'ai' if gemini_available else 'demo' }}"></div>
+    <span>{{ 'Gemini AI Active' if gemini_available else 'Demo Mode' }}</span>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+<!-- LANDING VIEW                                                              -->
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+<div id="landingView" class="view active">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="grid-overlay"></div>
+    <div class="hero-badge">
+      <i data-lucide="sparkles" class="icon-xs"></i>
+      <span>AI-Powered Engineering Blueprint Generator</span>
+    </div>
+    <h1 class="hero-title">
+      From <span class="gradient-text">Idea</span> to<br>
+      <span class="gradient-text">Build-Ready</span> Project
+    </h1>
+    <p class="hero-subtitle">
+      Describe any project idea. ProjectForge AI instantly generates a complete engineering
+      blueprint &mdash; BOM, circuit wiring, code, budget breakdown, and innovation opportunities.
+    </p>
+    <div class="hero-actions">
+      <button class="btn btn-primary" onclick="App.showView('generatorView')">
+        <i data-lucide="sparkles" class="icon-sm"></i>
+        <span>Generate Blueprint</span>
+      </button>
+      <button class="btn btn-outline" onclick="document.getElementById('howItWorks').scrollIntoView({behavior:'smooth'})">
+        <i data-lucide="arrow-down" class="icon-sm"></i>
+        <span>How It Works</span>
+      </button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-number">AI-Powered</div><div class="stat-label">Analysis</div></div>
+      <div class="stat-item"><div class="stat-number">Budget-Aware</div><div class="stat-label">Planning</div></div>
+      <div class="stat-item"><div class="stat-number">Structured</div><div class="stat-label">Blueprint</div></div>
+      <div class="stat-item"><div class="stat-number">INR</div><div class="stat-label">Pricing</div></div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <div id="howItWorks">
+    <div class="section">
+      <div class="section-header">
+        <div class="section-tag">Pipeline</div>
+        <h2 class="section-title">How ProjectForge AI Works</h2>
+        <p class="section-subtitle">Your idea transforms into a complete engineering package in seconds.</p>
+      </div>
+      <div class="pipeline-grid">
+        <div class="pipeline-card">
+          <div class="step-number">1</div>
+          <h3>Idea Input</h3>
+          <p>Describe your project in plain English. Include domain, budget, and target platform if known.</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="step-number">2</div>
+          <h3>AI Analysis</h3>
+          <p>Gemini AI or the offline demo engine analyses the idea and matches it against engineering knowledge.</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="step-number">3</div>
+          <h3>Requirements</h3>
+          <p>Functional, non-functional, hardware, and software requirements are extracted automatically.</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="step-number">4</div>
+          <h3>BOM &amp; Costing</h3>
+          <p>Full bill of materials with INR pricing, alternatives, and budget optimisation tips.</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="step-number">5</div>
+          <h3>Circuit Diagram</h3>
+          <p>Interactive SVG pin-connection diagram with colour-coded wires and component nodes.</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="step-number">6</div>
+          <h3>Sample Code</h3>
+          <p>Ready-to-flash Arduino or Python code template with comments and calibration constants.</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="step-number">7</div>
+          <h3>Blueprint Export</h3>
+          <p>Download as Markdown, JSON, or print a formatted PDF &mdash; ready for submission or sharing.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <div style="background: rgba(15,23,42,0.5); border-top: 1px solid rgba(99,102,241,0.1); border-bottom: 1px solid rgba(99,102,241,0.1)">
+    <div class="section">
+      <div class="section-header">
+        <div class="section-tag">Features</div>
+        <h2 class="section-title">Everything You Need to Build</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(99,102,241,0.12); color:#6366f1;">
+            <i data-lucide="cpu"></i>
+          </div>
+          <h3>AI-Powered Blueprint Generation</h3>
+          <p>Powered by Gemini API with intelligent fallback demo mode &mdash; works without any API key for judges and evaluators.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(6,182,212,0.12); color:#06b6d4;">
+            <i data-lucide="circuit-board"></i>
+          </div>
+          <h3>Interactive Circuit Visualiser</h3>
+          <p>SVG pin-connection diagram rendered dynamically for every project &mdash; colour-coded by signal type.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(16,185,129,0.12); color:#10b981;">
+            <i data-lucide="receipt"></i>
+          </div>
+          <h3>INR-Accurate BOM &amp; Costing</h3>
+          <p>Real Indian market pricing for every component with budget analysis and money-saving alternatives.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(249,115,22,0.12); color:#f97316;">
+            <i data-lucide="file-code-2"></i>
+          </div>
+          <h3>Ready-to-Flash Code</h3>
+          <p>Arduino / Python code with calibration constants, safety logic, and copy/download in one click.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(139,92,246,0.12); color:#8b5cf6;">
+            <i data-lucide="chart-line"></i>
+          </div>
+          <h3>Market Gap Analysis</h3>
+          <p>Identifies existing solutions, unmet needs, and innovation opportunities for your project domain.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(239,68,68,0.12); color:#ef4444;">
+            <i data-lucide="download"></i>
+          </div>
+          <h3>Multi-Format Export</h3>
+          <p>Download your blueprint as Markdown, JSON, or a print-ready PDF for academic or hackathon submission.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Presets -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-tag">Quick Launch</div>
+      <h2 class="section-title">Try a Preset Project</h2>
+      <p class="section-subtitle">Click any card to instantly generate a full blueprint.</p>
+    </div>
+    <div id="presetsGrid" class="presets-grid">
+      <div style="text-align:center;color:#475569;padding:40px;grid-column:1/-1">Loading presets...</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div style="padding: 80px 24px; text-align: center; background: radial-gradient(ellipse at 50% 50%, rgba(99,102,241,0.08) 0%, transparent 70%);">
+    <h2 style="font-size:2rem;font-weight:800;margin-bottom:16px">Start Building Your Project</h2>
+    <p style="color:#94a3b8;margin-bottom:32px;max-width:480px;margin-inline:auto">
+      Describe any engineering idea and receive a complete, build-ready project blueprint in under 30 seconds.
+    </p>
+    <button class="btn btn-primary" onclick="App.showView('generatorView')" style="font-size:1.05rem;padding:14px 36px">
+      <i data-lucide="sparkles" class="icon-sm"></i>
+      <span>Generate My Blueprint</span>
+    </button>
+  </div>
+
+</div><!-- /landingView -->
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+<!-- GENERATOR VIEW                                                            -->
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+<div id="generatorView" class="view generator-view">
+  <div class="generator-wrapper">
+    <div class="form-header">
+      <button class="back-btn" onclick="App.showView('landingView')">
+        <i data-lucide="arrow-left" class="icon-xs"></i>
+        <span>Back</span>
+      </button>
+      <h1 style="margin-top:16px">Describe Your Project</h1>
+      <p style="color:#94a3b8">Fill in the details below to generate your complete engineering blueprint.</p>
+    </div>
+
+    <div class="form-card">
+      <form id="generatorForm" onsubmit="App.generateProject(event)">
+        <div class="form-group">
+          <label class="form-label" for="ideaInput">Project Idea *</label>
+          <textarea class="form-control" id="ideaInput" placeholder="e.g. Smart irrigation system that automatically waters plants based on soil moisture and sends alerts to my phone..." required></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="domainSelect">Domain</label>
+            <select class="form-control" id="domainSelect">
+              <option>IoT</option>
+              <option>Robotics</option>
+              <option>Home Automation</option>
+              <option>Healthcare / Wearables</option>
+              <option>Agriculture / Smart Farming</option>
+              <option>Safety and Security</option>
+              <option>Environmental Monitoring</option>
+              <option>Education and Learning</option>
+              <option>Energy Management</option>
+              <option>Transportation</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="platformSelect">Target Platform</label>
+            <select class="form-control" id="platformSelect">
+              <option>Arduino Uno</option>
+              <option>Arduino Nano</option>
+              <option>ESP32</option>
+              <option>ESP8266 NodeMCU</option>
+              <option>Raspberry Pi 4</option>
+              <option>Raspberry Pi Zero 2 W</option>
+              <option>STM32</option>
+              <option>Any / Let AI Decide</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="budgetInput">Budget (INR)</label>
+            <input type="number" class="form-control" id="budgetInput" value="2000" min="200" max="50000" step="100">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="difficultySelect">Difficulty Level</label>
+            <select class="form-control" id="difficultySelect">
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="submit-btn" type="submit" id="submitBtn">
+          <i data-lucide="cpu" class="icon-sm"></i>
+          <span>Generate Complete Blueprint</span>
+        </button>
+      </form>
+
+      <!-- AI Loader (Step-by-step real progress) -->
+      <div id="aiLoader" class="ai-loader">
+        <div class="loader-orbital">
+          <div class="loader-icon">
+            <i data-lucide="cpu" style="width:28px;height:28px;color:#6366f1;"></i>
+          </div>
+        </div>
+        <div class="loader-heading">Analyzing your project idea...</div>
+        <div class="loader-progress-wrap">
+          <div class="loader-progress-bar">
+            <div class="loader-progress-fill" id="progressFill"></div>
+          </div>
+          <div class="loader-progress-text" id="progressPercent">0%</div>
+        </div>
+        <div class="loader-stages">
+          <div class="stage-item pending" id="s1">
+            <div class="stage-indicator"><span class="indicator-dot"></span></div>
+            <span class="stage-label">1. Parsing project requirements</span>
+          </div>
+          <div class="stage-item pending" id="s2">
+            <div class="stage-indicator"><span class="indicator-dot"></span></div>
+            <span class="stage-label">2. Selecting optimal components</span>
+          </div>
+          <div class="stage-item pending" id="s3">
+            <div class="stage-indicator"><span class="indicator-dot"></span></div>
+            <span class="stage-label">3. Calculating BOM and costs</span>
+          </div>
+          <div class="stage-item pending" id="s4">
+            <div class="stage-indicator"><span class="indicator-dot"></span></div>
+            <span class="stage-label">4. Generating circuit guidance</span>
+          </div>
+          <div class="stage-item pending" id="s5">
+            <div class="stage-indicator"><span class="indicator-dot"></span></div>
+            <span class="stage-label">5. Writing sample code</span>
+          </div>
+          <div class="stage-item pending" id="s6">
+            <div class="stage-indicator"><span class="indicator-dot"></span></div>
+            <span class="stage-label">6. Analyzing market opportunities</span>
+          </div>
+          <div class="stage-item pending" id="s7">
+            <div class="stage-indicator"><span class="indicator-dot"></span></div>
+            <span class="stage-label">7. Assembling final blueprint</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /generatorView -->
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+<!-- BLUEPRINT DASHBOARD                                                       -->
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+<div id="blueprintView" class="view blueprint-view">
+
+  <!-- Header -->
+  <div class="blueprint-header">
+    <div class="blueprint-title-block">
+      <div class="blueprint-badges-row">
+        <div id="blueprintModeBadge" class="blueprint-mode-badge">
+          <i data-lucide="sparkles" class="icon-xs"></i>
+          <span>AI Generated</span>
+        </div>
+        <div class="blueprint-completion-badge">
+          <span class="completion-dot"></span>
+          <span id="completionText">Blueprint Complete &bull; 7 / 7 Sections Generated</span>
+        </div>
+      </div>
+      <h1 class="blueprint-title" id="blueprintTitle">Project Blueprint</h1>
+      <div class="blueprint-meta">
+        <div class="meta-chip">Domain: <span id="bpDomain">&ndash;</span></div>
+        <div class="meta-chip">Platform: <span id="bpPlatform">&ndash;</span></div>
+        <div class="meta-chip">Difficulty: <span id="bpDifficulty">&ndash;</span></div>
+        <div class="meta-chip">Cost: <span id="bpCost">&ndash;</span></div>
+        <div class="meta-chip">Build Time: <span id="bpTime">&ndash;</span></div>
+        <div class="meta-chip">Feasibility: <span id="bpFeasibility">&ndash;</span></div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-end">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;">
+        <button class="back-btn" onclick="App.showView('generatorView')">
+          <i data-lucide="arrow-left" class="icon-xs"></i>
+          <span>New Blueprint</span>
+        </button>
+        <button class="export-btn regenerate-btn" onclick="App.confirmRegenerate()">
+          <i data-lucide="refresh-cw" class="icon-xs"></i>
+          <span>Regenerate Analysis</span>
+        </button>
+      </div>
+      <div class="export-bar">
+        <button class="export-btn" onclick="App.exportMarkdown()">
+          <i data-lucide="file-text" class="icon-xs"></i>
+          <span>Markdown</span>
+        </button>
+        <button class="export-btn" onclick="App.exportJSON()">
+          <i data-lucide="file-json" class="icon-xs"></i>
+          <span>JSON</span>
+        </button>
+        <button class="export-btn" onclick="App.printPDF()">
+          <i data-lucide="printer" class="icon-xs"></i>
+          <span>Print PDF</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="blueprint-layout">
+    <!-- Sidebar Navigation -->
+    <div class="blueprint-sidebar">
+      <div class="sidebar-title">Sections</div>
+      <div class="sidebar-nav-item active" data-target="sec-overview" onclick="App.scrollToSection('sec-overview')">
+        <span class="nav-icon"><i data-lucide="layout-dashboard"></i></span> Overview
+      </div>
+      <div class="sidebar-nav-item" data-target="sec-requirements" onclick="App.scrollToSection('sec-requirements')">
+        <span class="nav-icon"><i data-lucide="clipboard-list"></i></span> Requirements
+      </div>
+      <div class="sidebar-nav-item" data-target="sec-bom" onclick="App.scrollToSection('sec-bom')">
+        <span class="nav-icon"><i data-lucide="receipt"></i></span> BOM &amp; Costs
+      </div>
+      <div class="sidebar-nav-item" data-target="sec-circuit" onclick="App.scrollToSection('sec-circuit')">
+        <span class="nav-icon"><i data-lucide="circuit-board"></i></span> Circuit Diagram
+      </div>
+      <div class="sidebar-nav-item" data-target="sec-checklist" onclick="App.scrollToSection('sec-checklist')">
+        <span class="nav-icon"><i data-lucide="list-checks"></i></span> Checklist
+      </div>
+      <div class="sidebar-nav-item" data-target="sec-code" onclick="App.scrollToSection('sec-code')">
+        <span class="nav-icon"><i data-lucide="file-code-2"></i></span> Sample Code
+      </div>
+      <div class="sidebar-nav-item" data-target="sec-market" onclick="App.scrollToSection('sec-market')">
+        <span class="nav-icon"><i data-lucide="chart-line"></i></span> Market Analysis
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="blueprint-content">
+
+      <!-- 1. Overview -->
+      <section id="sec-overview" class="bp-section" data-section="sec-overview">
+        <h2 class="bp-section-title">
+          <div class="section-icon"><i data-lucide="layout-dashboard"></i></div> Project Overview
+        </h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="info-card-label">Objective</div>
+            <div class="info-card-value" id="bpObjective">&ndash;</div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label">Problem Solved</div>
+            <div class="info-card-value" id="bpProblem">&ndash;</div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label">Target Users</div>
+            <div class="info-card-value" id="bpTargetUsers">&ndash;</div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label">How It Works</div>
+            <div class="info-card-value" id="bpHowItWorks">&ndash;</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Requirements -->
+      <section id="sec-requirements" class="bp-section" data-section="sec-requirements">
+        <h2 class="bp-section-title">
+          <div class="section-icon"><i data-lucide="clipboard-list"></i></div> Project Requirements
+        </h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+          <div>
+            <h3 style="font-size:0.85rem;font-weight:700;color:#94a3b8;margin-bottom:12px;text-transform:uppercase;display:flex;align-items:center;gap:6px;">
+              <i data-lucide="cpu" class="icon-xs" style="color:#6366f1;"></i> Hardware
+            </h3>
+            <ul class="req-list" id="hwList"></ul>
+          </div>
+          <div>
+            <h3 style="font-size:0.85rem;font-weight:700;color:#94a3b8;margin-bottom:12px;text-transform:uppercase;display:flex;align-items:center;gap:6px;">
+              <i data-lucide="code-2" class="icon-xs" style="color:#06b6d4;"></i> Software
+            </h3>
+            <ul class="req-list" id="swList"></ul>
+          </div>
+          <div>
+            <h3 style="font-size:0.85rem;font-weight:700;color:#94a3b8;margin-bottom:12px;text-transform:uppercase;display:flex;align-items:center;gap:6px;">
+              <i data-lucide="check-circle-2" class="icon-xs" style="color:#10b981;"></i> Functional
+            </h3>
+            <ul class="req-list" id="funcList"></ul>
+          </div>
+          <div>
+            <h3 style="font-size:0.85rem;font-weight:700;color:#94a3b8;margin-bottom:12px;text-transform:uppercase;display:flex;align-items:center;gap:6px;">
+              <i data-lucide="shield-check" class="icon-xs" style="color:#8b5cf6;"></i> Non-Functional
+            </h3>
+            <ul class="req-list" id="nonfuncList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. BOM -->
+      <section id="sec-bom" class="bp-section" data-section="sec-bom">
+        <h2 class="bp-section-title">
+          <div class="section-icon"><i data-lucide="receipt"></i></div> Bill of Materials &amp; Budget
+        </h2>
+        <div class="bom-table-wrap">
+          <table class="bom-table">
+            <thead>
+              <tr>
+                <th>Component</th>
+                <th style="text-align:center">Qty</th>
+                <th>Purpose</th>
+                <th>Est. Cost</th>
+                <th>Alternative</th>
+              </tr>
+            </thead>
+            <tbody id="bomTableBody"></tbody>
+          </table>
+        </div>
+        <div style="margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:20px">
+          <div class="info-card">
+            <div class="info-card-label">Total Cost</div>
+            <div class="info-card-value" id="bomTotal" style="color:#10b981;font-size:1.3rem;font-weight:700">&ndash;</div>
+            <div style="font-size:0.78rem;color:#94a3b8;margin-top:6px" id="bomSavings"></div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label" style="display:flex;align-items:center;gap:6px;">
+              <i data-lucide="lightbulb" class="icon-xs" style="color:#eab308;"></i> Cost-Saving Tips
+            </div>
+            <ul class="req-list" id="costSavingTips"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Circuit Diagram -->
+      <section id="sec-circuit" class="bp-section" data-section="sec-circuit">
+        <h2 class="bp-section-title">
+          <div class="section-icon"><i data-lucide="circuit-board"></i></div> Circuit Diagram &amp; Pin Connections
+        </h2>
+        <div style="margin-bottom:12px;font-size:0.85rem;color:#94a3b8">
+          Microcontroller: <strong style="color:#f8fafc" id="bpMCU">&ndash;</strong>
+        </div>
+        <div class="circuit-container">
+          <div id="circuitDiagram"></div>
+        </div>
+        
+        <!-- Structured Signal Flow Visualizer -->
+        <div style="margin-top:16px;">
+          <div style="font-size:0.8rem;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:10px;">
+            Component Pin Mapping Guide
+          </div>
+          <div id="signalFlowGrid" class="signal-flow-grid"></div>
+        </div>
+
+        <div class="circuit-note-box">
+          <i data-lucide="info" class="icon-xs" style="color:#06b6d4;flex-shrink:0;"></i>
+          <div><strong style="color:#06b6d4">Guidance: </strong><span id="circuitNotes"></span></div>
+        </div>
+        <div class="connection-table-wrap" style="margin-top:20px">
+          <table class="connection-table">
+            <thead>
+              <tr><th>Source</th><th>Pin</th><th>Target</th><th>Target Pin</th><th>Description</th></tr>
+            </thead>
+            <tbody id="connectionTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 5. Implementation Checklist -->
+      <section id="sec-checklist" class="bp-section" data-section="sec-checklist">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px">
+          <h2 class="bp-section-title" style="margin:0">
+            <div class="section-icon"><i data-lucide="list-checks"></i></div> Implementation Checklist
+          </h2>
+          <div style="font-size:0.82rem;color:#94a3b8" id="progressLabel">0/0 steps</div>
+        </div>
+        <div class="checklist" id="checklistContainer"></div>
+      </section>
+
+      <!-- 6. Sample Code -->
+      <section id="sec-code" class="bp-section" data-section="sec-code">
+        <h2 class="bp-section-title">
+          <div class="section-icon"><i data-lucide="file-code-2"></i></div> Sample Code
+        </h2>
+        <div class="code-block-wrap">
+          <div class="code-header">
+            <div style="display:flex;gap:16px;align-items:center">
+              <span class="code-lang" id="codeLang">C++ (Arduino)</span>
+              <span class="code-filename" id="codeFilename">project.ino</span>
+            </div>
+            <div class="code-actions">
+              <button class="code-btn" onclick="App.copyCode()">
+                <i data-lucide="copy" class="icon-xs"></i>
+                <span class="btn-text">Copy</span>
+              </button>
+              <button class="code-btn" onclick="App.downloadCode()">
+                <i data-lucide="download" class="icon-xs"></i>
+                <span class="btn-text">Download</span>
+              </button>
+            </div>
+          </div>
+          <pre class="code-content"><code id="sampleCode">// Generating code...</code></pre>
+        </div>
+      </section>
+
+      <!-- 7. Market Analysis -->
+      <section id="sec-market" class="bp-section" data-section="sec-market">
+        <h2 class="bp-section-title">
+          <div class="section-icon"><i data-lucide="chart-line"></i></div> Market Gap Analysis &amp; Innovation
+        </h2>
+        <div class="market-grid">
+          <div class="market-card existing">
+            <div class="market-card-title">
+              <i data-lucide="layers" class="icon-xs"></i> Existing Solutions
+            </div>
+            <ul class="market-list" id="existingProjectsList"></ul>
+          </div>
+          <div class="market-card gaps">
+            <div class="market-card-title">
+              <i data-lucide="alert-circle" class="icon-xs"></i> Market Gaps
+            </div>
+            <ul class="market-list" id="marketGapsList"></ul>
+          </div>
+          <div class="market-card innovation">
+            <div class="market-card-title">
+              <i data-lucide="sparkles" class="icon-xs"></i> Innovation Opportunities
+            </div>
+            <ul class="market-list" id="innovationList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Engineering Verification Disclaimer -->
+      <div class="engineering-disclaimer">
+        <div class="disclaimer-icon-wrap">
+          <i data-lucide="shield-alert" class="icon-sm"></i>
+        </div>
+        <div class="disclaimer-text">
+          AI-generated engineering recommendations should be verified before physical implementation. Always validate component specifications, circuit connections, voltage requirements, and safety conditions.
+        </div>
+      </div>
+
+    </div><!-- /blueprint-content -->
+  </div><!-- /blueprint-layout -->
+
+</div><!-- /blueprintView -->
+
+<!-- Confirmation Modal for Regeneration -->
+<div id="confirmModal" class="modal-overlay">
+  <div class="modal-card">
+    <div class="modal-header">
+      <div class="modal-icon">
+        <i data-lucide="refresh-cw" class="icon-sm"></i>
+      </div>
+      <h3 class="modal-title">Regenerate this project analysis?</h3>
+    </div>
+    <p class="modal-desc">
+      This will create a new AI-generated blueprint based on your current project details.
+    </p>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="App.closeModal()">Cancel</button>
+      <button class="btn btn-primary" onclick="App.executeRegenerate()">
+        <i data-lucide="refresh-cw" class="icon-xs"></i>
+        <span>Regenerate</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast">
+  <span id="toastIcon" class="toast-icon"></span>
+  <span id="toastText"></span>
+</div>
+
+<script src="/static/js/circuit.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
