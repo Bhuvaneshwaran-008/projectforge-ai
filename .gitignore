@@ -1,0 +1,40 @@
+# Environment Variables & Secrets (CRITICAL: NEVER COMMIT REAL KEYS)
+.env
+.env.local
+.env.*.local
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / Packaging
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Operating System files
+.DS_Store
+Thumbs.db
