@@ -18,6 +18,7 @@ PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 load_dotenv(os.path.join(PROJECT_DIR, ".env"))
 
 from services.demo_engine import generate_blueprint as demo_generate
+from services.circuit_engine import validate_and_enrich_circuit
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_AVAILABLE = bool(GEMINI_API_KEY and GEMINI_API_KEY != "your_gemini_api_key_here")
@@ -134,6 +135,7 @@ Generate a COMPLETE build-ready engineering project blueprint conforming to the 
 
     blueprint = json.loads(raw.strip())
     blueprint["generated_by"] = "gemini_api"
+    blueprint["circuit_guidance"] = validate_and_enrich_circuit(blueprint.get("circuit_guidance"), blueprint.get("components"), platform)
     return {"success": True, "blueprint": blueprint, "mode": "ai"}
 
 
@@ -143,6 +145,9 @@ def generate_project_blueprint(idea, domain="IoT", budget=2000, difficulty="Begi
         try:
             return analyze_with_gemini(idea, domain, budget, difficulty, platform)
         except Exception as e:
-            print(f"[AI Engine] Gemini failed: {e} — falling back to demo engine")
+            print(f"[AI Engine] Gemini failed: {e} - falling back to demo engine")
 
-    return demo_generate(idea, domain, budget, difficulty, platform)
+    res = demo_generate(idea, domain, budget, difficulty, platform)
+    if res.get("blueprint"):
+        res["blueprint"]["circuit_guidance"] = validate_and_enrich_circuit(res["blueprint"].get("circuit_guidance"), res["blueprint"].get("components"), platform)
+    return res

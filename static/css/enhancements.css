@@ -1,0 +1,488 @@
+/* ══════════════════════════════════════════════════════════════════════════ */
+/* PROJECTFORGE AI - ENHANCEMENTS: ACCESSIBILITY, CHARTS & DATA TABLES        */
+/* Strictly matches the minimal light off-white & charcoal SaaS design.       */
+/* ══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Accessibility: Skip Link, SR-Only & Crisp Focus-Visible Rings ── */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 3000;
+  padding: 9px 14px;
+  background: var(--bg-dark);
+  color: #ffffff;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  transition: top 140ms var(--ease-out, ease);
+}
+.skip-link:focus {
+  top: 12px;
+  outline: 2px solid #ffffff;
+  outline-offset: -3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--bg-dark);
+  outline-offset: 2px;
+}
+
+/* ── Consistent Lucide Icon Stroke Weight ── */
+svg.lucide {
+  stroke-width: 1.75;
+}
+
+/* Prevent horizontal overflow while preserving sticky sidebar */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+.app-shell,
+.app-main,
+.page-canvas,
+.pf-kpi-card,
+.pf-chart-card,
+.seller-form-card,
+.seller-inventory-card,
+.table-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* ── Analytics KPI Strip (Real Data) ── */
+.pf-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.pf-kpi-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: transform 200ms var(--ease-out, ease), border-color 180ms ease, box-shadow 200ms ease;
+}
+.pf-kpi-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-color-light);
+  box-shadow: var(--shadow-sm);
+}
+.pf-kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 500;
+}
+.pf-kpi-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.pf-kpi-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+/* ── Analytics Charts Grid & Cards ── */
+.pf-charts-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.pf-charts-grid.single {
+  grid-template-columns: 1fr;
+}
+
+.pf-chart-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-xs);
+  min-width: 0;
+}
+.pf-chart-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.pf-chart-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+.pf-chart-subtitle {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin: 2px 0 0;
+}
+.pf-chart-body {
+  position: relative;
+  width: 100%;
+  min-height: 170px;
+}
+.pf-chart-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+.pf-chart-bar {
+  cursor: pointer;
+  transition: opacity 150ms ease, filter 150ms ease;
+}
+.pf-chart-bar:hover,
+.pf-chart-bar:focus {
+  opacity: 0.84;
+  outline: none;
+}
+
+/* Interactive Chart Tooltip */
+.pf-chart-tooltip {
+  position: fixed;
+  z-index: 2500;
+  pointer-events: none;
+  background: var(--bg-dark);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 7px 10px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate(-50%, -115%);
+  transition: opacity 120ms ease;
+  font-variant-numeric: tabular-nums;
+}
+.pf-chart-tooltip.visible {
+  opacity: 1;
+}
+.pf-chart-tooltip strong {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.pf-chart-tooltip span {
+  color: var(--text-on-dark-muted);
+}
+
+/* Donut Chart Legend */
+.pf-donut-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.pf-donut-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 132px;
+}
+.pf-donut-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+.pf-donut-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.pf-donut-swatch {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.pf-donut-count {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compact Horizontal Bars (Category/Domain summaries) */
+.pf-hbar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.pf-hbar-row {
+  display: grid;
+  grid-template-columns: 128px 1fr 48px;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+}
+.pf-hbar-name {
+  color: var(--text-secondary);
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pf-hbar-track {
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border-divider);
+  overflow: hidden;
+}
+.pf-hbar-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--bg-dark);
+  transition: width 360ms var(--ease-out, ease);
+}
+.pf-hbar-fill.muted {
+  background: repeating-linear-gradient(
+    -45deg,
+    #8a8a83,
+    #8a8a83 2px,
+    #d8d8d2 2px,
+    #d8d8d2 5px
+  );
+}
+.pf-hbar-val {
+  text-align: right;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── TanStack Table Controls (Search, Filter, Sort, Pagination) ── */
+.pf-table-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  background: var(--bg-card-subtle);
+  border-bottom: 1px solid var(--border-divider);
+}
+.pf-table-search {
+  position: relative;
+  flex: 1;
+  min-width: 180px;
+  max-width: 300px;
+}
+.pf-table-search svg {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+.pf-table-search input {
+  padding: 7px 10px 7px 32px;
+  font-size: 12.5px;
+  border-radius: var(--radius-sm);
+}
+.pf-table-filter-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pf-table-select {
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: inherit;
+  cursor: pointer;
+}
+.pf-table-select:hover {
+  border-color: var(--border-color-light);
+}
+
+th.pf-sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: color 140ms ease, background-color 140ms ease;
+}
+th.pf-sortable:hover {
+  color: var(--text-primary);
+  background: #efefeb;
+}
+.pf-sort-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.pf-sort-icon {
+  display: inline-flex;
+  color: #b4b4ad;
+  transition: color 140ms ease, transform 140ms ease;
+}
+th.pf-sortable[aria-sort="ascending"] .pf-sort-icon,
+th.pf-sortable[aria-sort="descending"] .pf-sort-icon {
+  color: var(--text-primary);
+}
+
+.pf-table-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 16px;
+  background: #fbfbfa;
+  border-top: 1px solid var(--border-divider);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.pf-page-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.pf-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  min-width: 28px;
+  padding: 0 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+.pf-page-btn:hover:not(:disabled) {
+  background: var(--bg-card-hover);
+  border-color: var(--border-color-light);
+}
+.pf-page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.pf-page-indicator {
+  font-variant-numeric: tabular-nums;
+  padding: 0 4px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.pf-table-empty {
+  text-align: center;
+  padding: 28px 16px !important;
+  color: var(--text-muted) !important;
+  font-size: 13px;
+}
+
+/* Home live ecosystem strip inside the top band */
+.hero-meta-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+.hero-meta-note strong {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1024px) {
+  .pf-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pf-charts-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .seller-grid,
+  .dashboard-body,
+  .overview-cards-grid,
+  .req-cards-grid,
+  .market-cards-grid,
+  .form-row {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .mobile-topbar {
+    width: 100%;
+    max-width: 100vw;
+  }
+  .page-top-band,
+  .page-canvas {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .pf-kpi-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pf-chart-header {
+    flex-wrap: wrap;
+  }
+  .pf-chart-card {
+    padding: 14px 14px;
+  }
+  .pf-hbar-row {
+    grid-template-columns: 96px 1fr 40px;
+  }
+  .pf-table-toolbar {
+    padding: 10px 12px;
+  }
+  .pf-table-search {
+    max-width: none;
+    width: 100%;
+    flex: 1 1 100%;
+  }
+}

@@ -38,3 +38,8 @@ eggs/
 # Operating System files
 .DS_Store
 Thumbs.db
+
+# Node / Build & Temp files
+node_modules/
+*.bak
+*.tmp

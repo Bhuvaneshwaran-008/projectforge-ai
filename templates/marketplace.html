@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Component Marketplace - ProjectForge AI</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="/static/css/marketplace.css">
+  <link rel="stylesheet" href="/static/css/animations.css">
+  <link rel="stylesheet" href="/static/css/enhancements.css">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1c1a'/%3E%3Cpolygon points='17 6 8 18 16 18 15 26 24 14 16 14 17 6' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="/static/js/vendor/lucide.min.js"></script>
+</head>
+<body class="marketplace-page">
+<a href="#mainContent" class="skip-link">Skip to main content</a>
+
+<div class="app-shell">
+  <!-- Mobile Topbar -->
+  <div class="mobile-topbar">
+    <a href="/" class="navbar-brand" style="padding:0;">
+      <div class="logo-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+      </div>
+      <span>ProjectForge</span>
+      <span class="brand-suffix">AI</span>
+    </a>
+    <button type="button" class="mobile-menu-btn" onclick="document.querySelector('.navbar').classList.toggle('open'); document.querySelector('.sidebar-backdrop').classList.toggle('open');" aria-label="Toggle Menu">
+      <i data-lucide="menu" class="icon-sm"></i>
+    </button>
+  </div>
+  <div class="sidebar-backdrop" onclick="document.querySelector('.navbar').classList.remove('open'); this.classList.remove('open');"></div>
+
+  <!-- ── Left Sidebar ── -->
+  <nav class="navbar">
+    <a href="/" class="navbar-brand">
+      <div class="logo-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+      </div>
+      <span>ProjectForge</span>
+      <span class="brand-suffix">AI</span>
+    </a>
+
+    <div>
+      <div class="sidebar-section-label">Workspace</div>
+      <div class="navbar-nav">
+        <a href="/" class="nav-link"><i data-lucide="home" class="icon-sm"></i> <span>Home</span></a>
+        <a href="/#generate" class="nav-link"><i data-lucide="sparkles" class="icon-sm"></i> <span>Generate</span></a>
+        <a href="/marketplace" class="nav-link active" aria-current="page"><i data-lucide="shopping-bag" class="icon-sm"></i> <span>Marketplace</span></a>
+        <a href="/stores" class="nav-link"><i data-lucide="store" class="icon-sm"></i> <span>Nearby Stores</span></a>
+        <a href="/events" class="nav-link"><i data-lucide="calendar" class="icon-sm"></i> <span>Hackathons & Events</span></a>
+      </div>
+    </div>
+
+    <div class="navbar-status-group">
+      <a href="/seller" class="seller-nav-btn"><i data-lucide="layout-grid" class="icon-sm"></i> <span>Seller Portal</span></a>
+      <div class="navbar-status">
+        <div class="status-dot green"></div>
+        <span>Marketplace Active</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Main Content ── -->
+  <div class="app-main" id="mainContent" tabindex="-1">
+    <!-- Warm Cream Top Band -->
+    <div class="page-top-band">
+      <div class="page-top-band-inner">
+        <div class="marketplace-header">
+          <div class="badge badge-cyan">Online Price Comparison</div>
+          <h1>Component Marketplace</h1>
+          <p>
+            Compare component prices across top Indian distributors (Robu, QuartzComponents, ElectronicsComp, MakerBazar, Amazon India).
+          </p>
+        </div>
+
+        <!-- Search & Category Filters -->
+        <div class="marketplace-toolbar">
+          <div class="marketplace-search-box">
+            <i data-lucide="search" class="icon-xs search-icon"></i>
+            <input type="text" id="marketplaceSearch" class="form-control marketplace-search-input" placeholder="Search components (ESP32, HC-SR04, OLED, Relay, Motor Driver...)" oninput="MarketplaceApp.filter()">
+          </div>
+          <div class="marketplace-categories">
+            <button class="mp-cat-btn active" onclick="MarketplaceApp.setCategory('All', this)">All</button>
+            <button class="mp-cat-btn" onclick="MarketplaceApp.setCategory('Microcontrollers', this)">Microcontrollers</button>
+            <button class="mp-cat-btn" onclick="MarketplaceApp.setCategory('Sensors', this)">Sensors</button>
+            <button class="mp-cat-btn" onclick="MarketplaceApp.setCategory('Displays', this)">Displays</button>
+            <button class="mp-cat-btn" onclick="MarketplaceApp.setCategory('Actuators', this)">Actuators</button>
+            <button class="mp-cat-btn" onclick="MarketplaceApp.setCategory('Prototyping', this)">Prototyping</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Crisp White Lower Canvas -->
+    <div class="page-canvas">
+      <!-- Active Project BOM Banner (if opened from blueprint) -->
+      <div id="bomBanner" class="marketplace-bom-banner" style="display:none;">
+        <div class="bom-banner-info">
+          <span class="badge" style="margin-bottom:8px;">Active Project BOM</span>
+          <h3 id="bomProjectTitle" style="margin:0 0 4px 0;">Project Title</h3>
+          <p class="text-muted" id="bomItemCount" style="font-size:13px;margin:0;">Showing required components</p>
+        </div>
+        <div class="bom-banner-actions">
+          <div class="bom-total-box">
+            <span class="text-muted" style="font-size:11px;">Total Best Online Cost</span>
+            <div class="bom-total-price" id="bomTotalPrice">&#8377;0</div>
+          </div>
+          <a href="/stores" class="btn btn-sm btn-outline">
+            <i data-lucide="store" class="icon-xs"></i>
+            <span>Compare Offline Stores</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Real-data Marketplace Analytics Strip -->
+      <div class="pf-charts-grid" id="mpAnalyticsGrid" style="display:none;">
+        <div class="pf-chart-card">
+          <div class="pf-chart-header">
+            <div>
+              <h2 class="pf-chart-title">Average Best Price by Category</h2>
+              <p class="pf-chart-subtitle">Lowest listed online price across matching distributors (INR)</p>
+            </div>
+            <span class="badge badge-outline" id="mpAnalyticsCount">0 Components</span>
+          </div>
+          <div class="pf-chart-body" id="mpPriceChart"></div>
+        </div>
+        <div class="pf-chart-card">
+          <div class="pf-chart-header">
+            <div>
+              <h2 class="pf-chart-title">Catalog Coverage</h2>
+              <p class="pf-chart-subtitle">Components listed per category</p>
+            </div>
+          </div>
+          <div id="mpCategoryBars"></div>
+        </div>
+      </div>
+
+      <!-- Component Cards Grid -->
+      <div id="marketplaceGrid" class="marketplace-cards-grid"></div>
+    </div>
+  </div>
+</div>
+
+<script src="/static/js/vendor/motion.min.js"></script>
+<script src="/static/js/charts.js"></script>
+<script src="/static/js/animations.js"></script>
+<script src="/static/js/marketplace.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hackathons & Engineering Events - ProjectForge AI</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="/static/css/events.css">
+  <link rel="stylesheet" href="/static/css/animations.css">
+  <link rel="stylesheet" href="/static/css/enhancements.css">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1c1a'/%3E%3Cpolygon points='17 6 8 18 16 18 15 26 24 14 16 14 17 6' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="/static/js/vendor/lucide.min.js"></script>
+</head>
+<body class="events-page">
+<a href="#mainContent" class="skip-link">Skip to main content</a>
+
+<div class="app-shell">
+  <!-- Mobile Topbar -->
+  <div class="mobile-topbar">
+    <a href="/" class="navbar-brand" style="padding:0;">
+      <div class="logo-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+      </div>
+      <span>ProjectForge</span>
+      <span class="brand-suffix">AI</span>
+    </a>
+    <button type="button" class="mobile-menu-btn" onclick="document.querySelector('.navbar').classList.toggle('open'); document.querySelector('.sidebar-backdrop').classList.toggle('open');" aria-label="Toggle Menu">
+      <i data-lucide="menu" class="icon-sm"></i>
+    </button>
+  </div>
+  <div class="sidebar-backdrop" onclick="document.querySelector('.navbar').classList.remove('open'); this.classList.remove('open');"></div>
+
+  <!-- ── Left Sidebar ── -->
+  <nav class="navbar">
+    <a href="/" class="navbar-brand">
+      <div class="logo-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+      </div>
+      <span>ProjectForge</span>
+      <span class="brand-suffix">AI</span>
+    </a>
+
+    <div>
+      <div class="sidebar-section-label">Workspace</div>
+      <div class="navbar-nav">
+        <a href="/" class="nav-link"><i data-lucide="home" class="icon-sm"></i> <span>Home</span></a>
+        <a href="/#generate" class="nav-link"><i data-lucide="sparkles" class="icon-sm"></i> <span>Generate</span></a>
+        <a href="/marketplace" class="nav-link"><i data-lucide="shopping-bag" class="icon-sm"></i> <span>Marketplace</span></a>
+        <a href="/stores" class="nav-link"><i data-lucide="store" class="icon-sm"></i> <span>Nearby Stores</span></a>
+        <a href="/events" class="nav-link active" aria-current="page"><i data-lucide="calendar" class="icon-sm"></i> <span>Hackathons & Events</span></a>
+      </div>
+    </div>
+
+    <div class="navbar-status-group">
+      <a href="/seller" class="seller-nav-btn"><i data-lucide="layout-grid" class="icon-sm"></i> <span>Seller Portal</span></a>
+      <div class="navbar-status">
+        <div class="status-dot green"></div>
+        <span>Events Feed Active</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Main Content ── -->
+  <div class="app-main" id="mainContent" tabindex="-1">
+    <!-- Warm Cream Top Band -->
+    <div class="page-top-band">
+      <div class="page-top-band-inner">
+        <div class="events-header">
+          <div class="badge badge-cyan">Student Competitions & Hackathons</div>
+          <h1>Hackathons & Engineering Events</h1>
+          <p>
+            Discover national hackathons, hardware challenges, robotics symposiums, and college technical fests across India.
+          </p>
+        </div>
+
+        <!-- Search & Domain Filter Toolbar -->
+        <div class="events-toolbar">
+          <div class="events-search-box">
+            <i data-lucide="search" class="icon-xs search-icon"></i>
+            <input type="text" id="eventsSearch" class="form-control events-search-input" placeholder="Search competitions (SIH, MakerFest, Intel, Robotics, IoT, IIT...)" oninput="EventsApp.filter()">
+          </div>
+          <div class="events-categories">
+            <button class="ev-cat-btn active" onclick="EventsApp.setDomain('All', this)">All</button>
+            <button class="ev-cat-btn" onclick="EventsApp.setDomain('IoT', this)">IoT & Hardware</button>
+            <button class="ev-cat-btn" onclick="EventsApp.setDomain('Robotics', this)">Robotics</button>
+            <button class="ev-cat-btn" onclick="EventsApp.setDomain('Smart Agriculture', this)">AgriTech</button>
+            <button class="ev-cat-btn" onclick="EventsApp.setDomain('Smart Cities', this)">Smart Cities</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Crisp White Lower Canvas -->
+    <div class="page-canvas">
+      <!-- AI Recommendations Banner -->
+      <div class="card events-ai-rec-banner" id="aiRecBanner">
+        <div class="ai-rec-header">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <div class="ai-rec-icon"><i data-lucide="sparkles" class="icon-sm"></i></div>
+            <div>
+              <h3 style="margin:0;font-size:15.5px;">Recommended for Your Project</h3>
+              <p class="text-muted" style="margin:0;font-size:12.5px;" id="aiRecSub">Matched based on your engineering domain & tech stack</p>
+            </div>
+          </div>
+          <span class="badge badge-dark">AI Matched</span>
+        </div>
+        <div class="ai-rec-grid" id="aiRecGrid"></div>
+      </div>
+
+      <!-- Real-data Events Analytics -->
+      <div class="pf-charts-grid" id="eventsAnalyticsGrid" style="display:none;">
+        <div class="pf-chart-card">
+          <div class="pf-chart-header">
+            <div>
+              <h2 class="pf-chart-title">Days Until Registration Deadline</h2>
+              <p class="pf-chart-subtitle">Live timeline for currently visible hackathons & events</p>
+            </div>
+            <span class="badge badge-outline" id="eventsAnalyticsBadge">0 Events</span>
+          </div>
+          <div class="pf-chart-body" id="eventsTimelineChart"></div>
+        </div>
+        <div class="pf-chart-card">
+          <div class="pf-chart-header">
+            <div>
+              <h2 class="pf-chart-title">Events by Mode</h2>
+              <p class="pf-chart-subtitle">Format breakdown of listed competitions</p>
+            </div>
+          </div>
+          <div id="eventsModeChart"></div>
+        </div>
+      </div>
+
+      <!-- Events Directory Grid -->
+      <div id="eventsGrid" class="events-cards-grid"></div>
+    </div>
+  </div>
+</div>
+
+<script src="/static/js/vendor/motion.min.js"></script>
+<script src="/static/js/charts.js"></script>
+<script src="/static/js/animations.js"></script>
+<script src="/static/js/events.js"></script>
+</body>
+</html>

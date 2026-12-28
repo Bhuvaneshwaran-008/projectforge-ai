@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nearby Electronics Stores - ProjectForge AI</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="/static/css/stores.css">
+  <link rel="stylesheet" href="/static/css/animations.css">
+  <link rel="stylesheet" href="/static/css/enhancements.css">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1c1a'/%3E%3Cpolygon points='17 6 8 18 16 18 15 26 24 14 16 14 17 6' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="/static/js/vendor/lucide.min.js"></script>
+</head>
+<body class="stores-page">
+<a href="#mainContent" class="skip-link">Skip to main content</a>
+
+<div class="app-shell">
+  <!-- Mobile Topbar -->
+  <div class="mobile-topbar">
+    <a href="/" class="navbar-brand" style="padding:0;">
+      <div class="logo-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+      </div>
+      <span>ProjectForge</span>
+      <span class="brand-suffix">AI</span>
+    </a>
+    <button type="button" class="mobile-menu-btn" onclick="document.querySelector('.navbar').classList.toggle('open'); document.querySelector('.sidebar-backdrop').classList.toggle('open');" aria-label="Toggle Menu">
+      <i data-lucide="menu" class="icon-sm"></i>
+    </button>
+  </div>
+  <div class="sidebar-backdrop" onclick="document.querySelector('.navbar').classList.remove('open'); this.classList.remove('open');"></div>
+
+  <!-- ── Left Sidebar ── -->
+  <nav class="navbar">
+    <a href="/" class="navbar-brand">
+      <div class="logo-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+      </div>
+      <span>ProjectForge</span>
+      <span class="brand-suffix">AI</span>
+    </a>
+
+    <div>
+      <div class="sidebar-section-label">Workspace</div>
+      <div class="navbar-nav">
+        <a href="/" class="nav-link"><i data-lucide="home" class="icon-sm"></i> <span>Home</span></a>
+        <a href="/#generate" class="nav-link"><i data-lucide="sparkles" class="icon-sm"></i> <span>Generate</span></a>
+        <a href="/marketplace" class="nav-link"><i data-lucide="shopping-bag" class="icon-sm"></i> <span>Marketplace</span></a>
+        <a href="/stores" class="nav-link active" aria-current="page"><i data-lucide="store" class="icon-sm"></i> <span>Nearby Stores</span></a>
+        <a href="/events" class="nav-link"><i data-lucide="calendar" class="icon-sm"></i> <span>Hackathons & Events</span></a>
+      </div>
+    </div>
+
+    <div class="navbar-status-group">
+      <a href="/seller" class="seller-nav-btn"><i data-lucide="layout-grid" class="icon-sm"></i> <span>Seller Portal</span></a>
+      <div class="navbar-status">
+        <div class="status-dot green"></div>
+        <span>Stores Directory Active</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Main Content ── -->
+  <div class="app-main" id="mainContent" tabindex="-1">
+    <!-- Warm Cream Top Band -->
+    <div class="page-top-band">
+      <div class="page-top-band-inner">
+        <div class="stores-header">
+          <div class="badge badge-cyan">Local Physical Retail Stores</div>
+          <h1>Nearby Electronics Stores</h1>
+          <p>
+            Find walk-in electronics shops and compare real-time offline component prices with online distributors.
+          </p>
+        </div>
+
+        <!-- Location Filter Card -->
+        <div class="card stores-filter-card">
+          <div class="form-row" style="margin-bottom:0;">
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label"><i data-lucide="map-pin" class="icon-xs"></i> Select City / Tech Hub</label>
+              <select id="storeCity" class="form-control" onchange="StoresApp.filter()">
+                <option value="all">All Cities (Pan-India Hubs)</option>
+                <option value="Bangalore">Bangalore (SP Road / Koramangala)</option>
+                <option value="Chennai">Chennai (Ritchie Street / Mount Road)</option>
+                <option value="Mumbai">Mumbai (Lamington Road / Grant Road)</option>
+                <option value="Delhi NCR">Delhi NCR (Nehru Place)</option>
+                <option value="Hyderabad">Hyderabad (Koti / Bank Street)</option>
+              </select>
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label"><i data-lucide="search" class="icon-xs"></i> Search by Component</label>
+              <input type="text" id="storeComponent" class="form-control" placeholder="e.g. ESP32, HC-SR04, OLED, Arduino, Relay..." oninput="StoresApp.filter()">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Crisp White Lower Canvas -->
+    <div class="page-canvas">
+      <!-- Live Online vs Offline Price Match Highlight -->
+      <div class="card stores-price-match-card" id="priceMatchCard">
+        <div class="price-match-header">
+          <div>
+            <span class="badge badge-purple" style="margin-bottom:6px;">Live Price Match</span>
+            <h3 style="margin:0;font-size:18px;" id="pmComponentName">ESP32 DevKit V1</h3>
+          </div>
+          <div class="pm-best-tag" id="pmBestDealTag">
+            <i data-lucide="tag" class="icon-xs"></i>
+            <span id="pmBestDealText">Offline Stores are &#8377;29 Cheaper!</span>
+          </div>
+        </div>
+        <div class="pm-boxes-row">
+          <div class="pm-box online-box">
+            <div class="pm-box-label">Best Online Deal</div>
+            <div class="pm-box-price" id="pmOnlinePrice">&#8377;419</div>
+            <div class="pm-box-sub text-muted" id="pmOnlineSeller">QuartzComponents (3-4 Days)</div>
+          </div>
+          <div class="pm-vs-circle">VS</div>
+          <div class="pm-box offline-box">
+            <div class="pm-box-label">Nearby Physical Store</div>
+            <div class="pm-box-price" id="pmOfflinePrice">&#8377;390</div>
+            <div class="pm-box-sub" id="pmOfflineStore">SP Road Microtronics (In Stock &bull; 1.2 km)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Real-data Store Inventory Analytics -->
+      <div class="pf-charts-grid single" id="storesAnalyticsGrid" style="display:none;">
+        <div class="pf-chart-card">
+          <div class="pf-chart-header">
+            <div>
+              <h2 class="pf-chart-title">In-Store Stock Units by Retailer</h2>
+              <p class="pf-chart-subtitle">Total available component units across currently matched physical stores</p>
+            </div>
+            <span class="badge badge-outline" id="storesAnalyticsBadge">0 Stores</span>
+          </div>
+          <div class="pf-chart-body" id="storesStockChart"></div>
+        </div>
+      </div>
+
+      <!-- Stores Directory Grid -->
+      <div id="storesGrid" class="stores-directory-grid"></div>
+    </div>
+  </div>
+</div>
+
+<script src="/static/js/vendor/motion.min.js"></script>
+<script src="/static/js/charts.js"></script>
+<script src="/static/js/animations.js"></script>
+<script src="/static/js/stores.js"></script>
+</body>
+</html>

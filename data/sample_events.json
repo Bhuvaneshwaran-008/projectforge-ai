@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sih-2026",
+    "title": "Smart India Hackathon (Hardware & Software Edition)",
+    "organizer": "Ministry of Education & AICTE",
+    "location": "Pan-India / Nodal Centers",
+    "mode": "Hybrid",
+    "event_date": "Oct 15 - 17, 2026",
+    "deadline": "Sep 20, 2026",
+    "days_left": 18,
+    "eligibility": "College & University Engineering Students",
+    "domain": "IoT, Robotics, Smart Automation, Clean Energy, Healthcare",
+    "tags": [
+      "Hardware",
+      "IoT",
+      "National",
+      "Smart Agriculture"
+    ],
+    "prize_pool": "\u20b91,00,00,000+ (\u20b91 Lakh per problem statement)",
+    "source": "AICTE Innovation Cell",
+    "registration_url": "https://www.sih.gov.in/",
+    "summary": "India's premier nationwide innovation challenge tackling real-world problems in agriculture, smart cities, healthcare, robotics, and disaster management."
+  },
+  {
+    "id": "makerfest-iot-2026",
+    "title": "National IoT & Hardware Innovation Challenge",
+    "organizer": "IIT Madras Research Park & Maker Bhavan",
+    "location": "Chennai / Online Round 1",
+    "mode": "Hybrid",
+    "event_date": "Nov 05 - 07, 2026",
+    "deadline": "Oct 10, 2026",
+    "days_left": 34,
+    "eligibility": "Undergraduates, Maker Teams, Hardware Innovators",
+    "domain": "IoT, Embedded Systems, Edge AI, Sensor Networks",
+    "tags": [
+      "IoT",
+      "Hardware",
+      "Embedded",
+      "Edge AI"
+    ],
+    "prize_pool": "\u20b95,00,000 + Incubation & Prototyping Grants",
+    "source": "IIT Madras",
+    "registration_url": "https://www.iitm.ac.in/",
+    "summary": "Build physical hardware prototypes for industrial automation, remote monitoring, smart irrigation, and smart waste management with seed funding."
+  },
+  {
+    "id": "hack-ai-edge-2026",
+    "title": "Edge AI & Robotics Grand Prix 2026",
+    "organizer": "Intel Developer Zone & IISc Bangalore",
+    "location": "Bangalore / Online",
+    "mode": "Online & In-Person Finale",
+    "event_date": "Sep 28 - 30, 2026",
+    "deadline": "Sep 12, 2026",
+    "days_left": 12,
+    "eligibility": "Open to all engineering students and hobbyists",
+    "domain": "Robotics, Computer Vision, Edge AI, Autonomous Systems",
+    "tags": [
+      "Robotics",
+      "AI/ML",
+      "Autonomous",
+      "Computer Vision"
+    ],
+    "prize_pool": "\u20b97,50,000 + Intel OpenVINO Hardware Kits",
+    "source": "Intel / IISc",
+    "registration_url": "https://www.intel.in/",
+    "summary": "Develop computer-vision enabled autonomous rovers, obstacle avoidance systems, drone telemetry, and real-time inference on edge microcontrollers."
+  },
+  {
+    "id": "green-tech-symposium-2026",
+    "title": "AgriTech & Climate Innovation Challenge",
+    "organizer": "T-Hub Hyderabad & ICRISAT",
+    "location": "Hyderabad",
+    "mode": "In-Person",
+    "event_date": "Oct 22 - 24, 2026",
+    "deadline": "Oct 01, 2026",
+    "days_left": 25,
+    "eligibility": "Student startups, research scholars, engineers",
+    "domain": "Smart Agriculture, Water Conservation, IoT, Green Tech",
+    "tags": [
+      "Smart Agriculture",
+      "IoT",
+      "GreenTech",
+      "Sensors"
+    ],
+    "prize_pool": "\u20b93,50,000 + Direct Pilot Deployment in Greenhouses",
+    "source": "T-Hub",
+    "registration_url": "https://t-hub.co/",
+    "summary": "Design automated drip irrigation, soil telemetry nodes, smart greenhouse monitors, and gas leak detection safety solutions for sustainable farms."
+  },
+  {
+    "id": "code-hardware-2026",
+    "title": "India Embedded Systems & VLSI Hackathon",
+    "organizer": "IEEE India Council & Texas Instruments",
+    "location": "Online (Pan-India)",
+    "mode": "Online",
+    "event_date": "Nov 18 - 20, 2026",
+    "deadline": "Nov 02, 2026",
+    "days_left": 55,
+    "eligibility": "ECE, EEE, CSE students and VLSI enthusiasts",
+    "domain": "Embedded C++, Firmware, PCB Design, Low-Power IoT",
+    "tags": [
+      "Embedded",
+      "Firmware",
+      "PCB",
+      "Hardware"
+    ],
+    "prize_pool": "\u20b94,00,000 + TI LaunchPad Evaluation Kits",
+    "source": "IEEE India",
+    "registration_url": "https://ieeeindiacouncil.org/",
+    "summary": "Showcase ultra low-power firmware development, custom sensor integration, RTOS task management, and communication protocol architectures."
+  },
+  {
+    "id": "smart-cities-hack-2026",
+    "title": "UrbanTech & Smart Waste Innovation Summit",
+    "organizer": "NITI Aayog & IIT Delhi",
+    "location": "Delhi NCR",
+    "mode": "Hybrid",
+    "event_date": "Oct 28 - 30, 2026",
+    "deadline": "Oct 15, 2026",
+    "days_left": 38,
+    "eligibility": "Interdisciplinary Student Teams",
+    "domain": "Smart Cities, Waste Management, IoT, Ultrasonic Sensing",
+    "tags": [
+      "Smart Cities",
+      "IoT",
+      "Waste Management",
+      "Automation"
+    ],
+    "prize_pool": "\u20b96,00,000 + Municipal Corporation Pilot Testing",
+    "source": "NITI Aayog",
+    "registration_url": "https://www.niti.gov.in/",
+    "summary": "Focus on smart dustbins with ultrasonic fill telemetry, automated street lights with LDRs, RFID attendance hubs, and centralized dashboard integrations."
+  }
+]

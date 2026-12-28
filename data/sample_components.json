@@ -1,0 +1,712 @@
+[
+  {
+    "id": "esp32-devkit",
+    "name": "ESP32 DevKit V1 (Wi-Fi + BLE)",
+    "category": "Microcontrollers",
+    "specs": "Dual-Core 240MHz, 520KB SRAM, 4MB Flash, Wi-Fi 802.11 b/g/n, BLE 4.2",
+    "compatibility": "Arduino IDE, ESP-IDF, MicroPython",
+    "image_icon": "cpu",
+    "stores": [
+      {
+        "seller": "Robu.in",
+        "price": 439,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/esp32-development-board-wifi-bluetooth/"
+      },
+      {
+        "seller": "QuartzComponents",
+        "price": 419,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/esp32-wifi-bluetooth-development-board"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 450,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/esp32-development-board"
+      },
+      {
+        "seller": "MakerBazar",
+        "price": 425,
+        "stock": "Limited Stock",
+        "delivery": "3-5 Days",
+        "url": "https://makerbazar.in/products/esp32-development-board"
+      },
+      {
+        "seller": "Amazon.in",
+        "price": 549,
+        "stock": "Prime In Stock",
+        "delivery": "1 Day",
+        "url": "https://www.amazon.in/dp/B0718T232Z"
+      }
+    ]
+  },
+  {
+    "id": "arduino-uno-r3",
+    "name": "Arduino Uno R3 (ATmega328P)",
+    "category": "Microcontrollers",
+    "specs": "16MHz ATmega328P, 14 Digital I/O, 6 PWM, 6 Analog inputs, 5V operating logic",
+    "compatibility": "Arduino IDE, PlatformIO",
+    "image_icon": "cpu",
+    "stores": [
+      {
+        "seller": "Robu.in",
+        "price": 449,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/uno-r3-ch340g-atmega328p-development-board/"
+      },
+      {
+        "seller": "QuartzComponents",
+        "price": 420,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/uno-r3-ch340g-board"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 460,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/uno-r3-board"
+      },
+      {
+        "seller": "Amazon.in",
+        "price": 599,
+        "stock": "Prime In Stock",
+        "delivery": "1 Day",
+        "url": "https://www.amazon.in/dp/B008GRTSV6"
+      }
+    ]
+  },
+  {
+    "id": "arduino-nano",
+    "name": "Arduino Nano V3.0 (CH340)",
+    "category": "Microcontrollers",
+    "specs": "16MHz ATmega328P, 22 Digital/Analog Pins, Breadboard-friendly DIP-30 footprint",
+    "compatibility": "Arduino IDE",
+    "image_icon": "cpu",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 210,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/arduino-nano-v3-0"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 230,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/arduino-nano-v3-0-ch340g/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 225,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/arduino-nano-v3"
+      }
+    ]
+  },
+  {
+    "id": "esp8266-nodemcu",
+    "name": "NodeMCU ESP8266 V3 Wi-Fi Board",
+    "category": "Microcontrollers",
+    "specs": "80MHz Tensilica L106, 4MB Flash, 802.11 b/g/n Wi-Fi, 11 GPIOs, 1 ADC",
+    "compatibility": "Arduino IDE, NodeMCU Lua, MicroPython",
+    "image_icon": "wifi",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 269,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/nodemcu-esp8266"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 289,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/nodemcu-esp8266-wifi-development-board/"
+      },
+      {
+        "seller": "MakerBazar",
+        "price": 279,
+        "stock": "In Stock",
+        "delivery": "3-5 Days",
+        "url": "https://makerbazar.in/products/nodemcu-esp8266"
+      }
+    ]
+  },
+  {
+    "id": "raspberry-pi-4-4gb",
+    "name": "Raspberry Pi 4 Model B (4GB RAM)",
+    "category": "Microcontrollers",
+    "specs": "Quad-Core Broadcom BCM2711 1.5GHz, 4GB LPDDR4, Dual 4K HDMI, Gigabit Ethernet",
+    "compatibility": "Raspberry Pi OS, Ubuntu, Python, ROS",
+    "image_icon": "hard-drive",
+    "stores": [
+      {
+        "seller": "Robu.in",
+        "price": 5499,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/raspberry-pi-4-model-b-4gb/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 5650,
+        "stock": "Limited Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/raspberry-pi-4-4gb"
+      },
+      {
+        "seller": "Amazon.in",
+        "price": 6199,
+        "stock": "Prime In Stock",
+        "delivery": "1 Day",
+        "url": "https://www.amazon.in/dp/B07TC2BK1X"
+      }
+    ]
+  },
+  {
+    "id": "hc-sr04",
+    "name": "HC-SR04 Ultrasonic Distance Sensor",
+    "category": "Sensors",
+    "specs": "Operating Range: 2cm - 400cm, Accuracy: 3mm, 5V DC, Trigger/Echo pulse interface",
+    "compatibility": "Arduino, ESP32, Raspberry Pi, STM32",
+    "image_icon": "radio",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 69,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/hc-sr04-ultrasonic-sensor"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 79,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/hc-sr04-ultrasonic-sensor/"
+      },
+      {
+        "seller": "MakerBazar",
+        "price": 75,
+        "stock": "In Stock",
+        "delivery": "3-5 Days",
+        "url": "https://makerbazar.in/products/hc-sr04-sensor"
+      },
+      {
+        "seller": "Amazon.in",
+        "price": 149,
+        "stock": "In Stock",
+        "delivery": "2 Days",
+        "url": "https://www.amazon.in/dp/B00E0NXTJW"
+      }
+    ]
+  },
+  {
+    "id": "dht11",
+    "name": "DHT11 Temperature & Humidity Sensor",
+    "category": "Sensors",
+    "specs": "Temperature: 0-50\u00b0C (\u00b12\u00b0C), Humidity: 20-90% RH (\u00b15%), 1-Wire Single Bus protocol",
+    "compatibility": "Arduino, ESP8266, ESP32",
+    "image_icon": "thermometer",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 79,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/dht11-sensor-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 89,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/dht11-sensor-module/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 85,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/dht11-module"
+      }
+    ]
+  },
+  {
+    "id": "dht22",
+    "name": "DHT22 / AM2302 High-Precision Temp & Humidity",
+    "category": "Sensors",
+    "specs": "Temperature: -40 to 80\u00b0C (\u00b10.5\u00b0C), Humidity: 0-100% RH (\u00b12%), 3.3V-5V logic",
+    "compatibility": "Arduino, ESP32, Raspberry Pi",
+    "image_icon": "thermometer",
+    "stores": [
+      {
+        "seller": "Robu.in",
+        "price": 229,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/dht22-am2302-digital-temperature-and-humidity-sensor-module/"
+      },
+      {
+        "seller": "QuartzComponents",
+        "price": 215,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/dht22-sensor"
+      },
+      {
+        "seller": "MakerBazar",
+        "price": 220,
+        "stock": "In Stock",
+        "delivery": "3-5 Days",
+        "url": "https://makerbazar.in/products/dht22-sensor"
+      }
+    ]
+  },
+  {
+    "id": "mq-2",
+    "name": "MQ-2 Gas / Smoke / LPG Sensor Module",
+    "category": "Sensors",
+    "specs": "Detects LPG, Propane, Methane, Hydrogen, Alcohol, Smoke. Analog (AO) + Digital (DO)",
+    "compatibility": "Arduino, ESP32, Raspberry Pi (via ADC)",
+    "image_icon": "activity",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 99,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/mq-2-gas-sensor-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 115,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/mq-2-smoke-methane-butane-gas-sensor-module/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 110,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/mq-2-gas-sensor"
+      }
+    ]
+  },
+  {
+    "id": "capacitive-soil",
+    "name": "Capacitive Soil Moisture Sensor v1.2",
+    "category": "Sensors",
+    "specs": "Corrosion-resistant capacitive PCB, Analog Output (1.2V-3.0V), 3.3V-5V operating voltage",
+    "compatibility": "ESP32, Arduino, Raspberry Pi Pico",
+    "image_icon": "droplet",
+    "stores": [
+      {
+        "seller": "Robu.in",
+        "price": 69,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/capacitive-soil-moisture-sensor-module/"
+      },
+      {
+        "seller": "QuartzComponents",
+        "price": 59,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/capacitive-soil-moisture-sensor"
+      },
+      {
+        "seller": "MakerBazar",
+        "price": 65,
+        "stock": "In Stock",
+        "delivery": "3-5 Days",
+        "url": "https://makerbazar.in/products/capacitive-soil-sensor"
+      }
+    ]
+  },
+  {
+    "id": "rc522-rfid",
+    "name": "RC522 13.56MHz RFID Reader + Key Fob + Card",
+    "category": "Sensors",
+    "specs": "SPI interface, 13.56MHz Mifare standard, 3.3V power, 50mm read range",
+    "compatibility": "Arduino, ESP8266, ESP32, STM32",
+    "image_icon": "credit-card",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 139,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/rc522-rfid-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 159,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/rc522-rfid-card-reader-module-13-56mhz/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 150,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/rc522-rfid-module"
+      }
+    ]
+  },
+  {
+    "id": "pir-hc-sr501",
+    "name": "HC-SR501 PIR Motion Sensor Module",
+    "category": "Sensors",
+    "specs": "Detection angle: <120\u00b0, Range: 3-7 meters adjustable, 3.3V digital high/low output",
+    "compatibility": "All Microcontrollers and Single Board Computers",
+    "image_icon": "eye",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 59,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/hc-sr501-pir-motion-sensor"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 69,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/hc-sr501-pir-motion-sensor-module/"
+      },
+      {
+        "seller": "Amazon.in",
+        "price": 129,
+        "stock": "In Stock",
+        "delivery": "2 Days",
+        "url": "https://www.amazon.in/dp/B07954L68S"
+      }
+    ]
+  },
+  {
+    "id": "mpu6050",
+    "name": "MPU-6050 6-Axis Gyroscope + Accelerometer (GY-521)",
+    "category": "Sensors",
+    "specs": "3-Axis Gyroscope (\u00b1250 to \u00b12000\u00b0/s), 3-Axis Accelerometer (\u00b12g to \u00b116g), I2C address 0x68",
+    "compatibility": "Arduino, ESP32, Raspberry Pi, Robotics Controllers",
+    "image_icon": "navigation",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 119,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/mpu6050-gyro-sensor-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 139,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/gy-521-mpu-6050-3-axis-gyroscope-and-accelerometer-module/"
+      },
+      {
+        "seller": "MakerBazar",
+        "price": 129,
+        "stock": "In Stock",
+        "delivery": "3-5 Days",
+        "url": "https://makerbazar.in/products/mpu6050-sensor"
+      }
+    ]
+  },
+  {
+    "id": "oled-ssd1306",
+    "name": "0.96 inch I2C OLED Display (SSD1306 128x64)",
+    "category": "Displays",
+    "specs": "128x64 pixels, Blue/White or Yellow-Blue, I2C address 0x3C, 3.3V-5V power supply",
+    "compatibility": "Adafruit_SSD1306, u8g2, Python PIL",
+    "image_icon": "monitor",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 189,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/0-96-inch-i2c-oled-display-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 209,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/0-96-inch-blue-i2c-iic-oled-display-module/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 199,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/0.96-inch-oled-display"
+      }
+    ]
+  },
+  {
+    "id": "lcd-1602-i2c",
+    "name": "16x2 Character LCD with I2C Backpack (HD44780)",
+    "category": "Displays",
+    "specs": "16 characters x 2 lines, Blue backlight, PCF8574 I2C adapter, 4-pin connection (VCC, GND, SDA, SCL)",
+    "compatibility": "Arduino LiquidCrystal_I2C, Python RPLCD",
+    "image_icon": "monitor",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 179,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/1602-lcd-with-i2c-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 199,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/16x2-character-lcd-display-with-i2c-interface/"
+      },
+      {
+        "seller": "Amazon.in",
+        "price": 269,
+        "stock": "Prime In Stock",
+        "delivery": "1 Day",
+        "url": "https://www.amazon.in/dp/B078JJXF9M"
+      }
+    ]
+  },
+  {
+    "id": "relay-5v-1ch",
+    "name": "5V 1-Channel Optoisolated Relay Module",
+    "category": "Actuators",
+    "specs": "Switching: 10A 250V AC / 10A 30V DC, Optocoupler isolation, High/Low trigger jumper",
+    "compatibility": "Arduino, ESP32, Raspberry Pi (transistor driven)",
+    "image_icon": "power",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 49,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/5v-1-channel-relay-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 59,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/5v-1-channel-relay-module/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 55,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/1-channel-5v-relay-module"
+      }
+    ]
+  },
+  {
+    "id": "relay-5v-4ch",
+    "name": "5V 4-Channel Relay Module with Optocoupler",
+    "category": "Actuators",
+    "specs": "4 Independent channels, 10A 250VAC rating, status LEDs per relay, 5V trigger",
+    "compatibility": "Arduino, ESP32, Smart Home Systems",
+    "image_icon": "power",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 159,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/4-channel-5v-relay-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 189,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/4-channel-5v-relay-module/"
+      },
+      {
+        "seller": "MakerBazar",
+        "price": 175,
+        "stock": "In Stock",
+        "delivery": "3-5 Days",
+        "url": "https://makerbazar.in/products/4-channel-relay"
+      }
+    ]
+  },
+  {
+    "id": "sg90-servo",
+    "name": "TowerPro SG90 9g Micro Servo Motor",
+    "category": "Actuators",
+    "specs": "Rotation: 0-180\u00b0, Torque: 1.8 kg-cm @ 4.8V, PWM 50Hz control (1ms - 2ms pulse width)",
+    "compatibility": "Arduino Servo library, ESP32 LEDC, Raspberry Pi",
+    "image_icon": "repeat",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 89,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/sg90-servo-motor"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 99,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/towerpro-sg90-9g-micro-servo-motor/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 95,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/sg90-micro-servo-motor"
+      }
+    ]
+  },
+  {
+    "id": "dc-water-pump",
+    "name": "Mini 5V Submersible DC Water Pump + 1m Silicone Tube",
+    "category": "Actuators",
+    "specs": "Voltage: 3-5V DC, Current: 100-200mA, Flow rate: 80-120 L/H, Lift: 0.3-0.8 meters",
+    "compatibility": "Controlled via 5V Relay or NPN Transistor (TIP120/2N2222)",
+    "image_icon": "droplet",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 99,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/mini-submersible-water-pump-5v"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 115,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/mini-submersible-water-pump-3v-5v-dc/"
+      },
+      {
+        "seller": "MakerBazar",
+        "price": 105,
+        "stock": "In Stock",
+        "delivery": "3-5 Days",
+        "url": "https://makerbazar.in/products/mini-water-pump"
+      }
+    ]
+  },
+  {
+    "id": "l298n-motor-driver",
+    "name": "L298N Dual H-Bridge DC / Stepper Motor Driver",
+    "category": "Actuators",
+    "specs": "Drives 2 DC motors (bidirectional + PWM speed) or 1 stepper motor. 5V-35V, 2A peak per channel",
+    "compatibility": "Arduino, ESP32, Raspberry Pi, Robotics Chassis",
+    "image_icon": "zap",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 149,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/l298n-motor-driver-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 169,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/l298n-2a-dual-motor-driver-module/"
+      },
+      {
+        "seller": "Amazon.in",
+        "price": 229,
+        "stock": "Prime In Stock",
+        "delivery": "1 Day",
+        "url": "https://www.amazon.in/dp/B0797MGY9M"
+      }
+    ]
+  },
+  {
+    "id": "active-buzzer",
+    "name": "5V Active Buzzer Module",
+    "category": "Actuators",
+    "specs": "Sound Output: 85dB @ 10cm, 5V DC, Built-in oscillating source (requires only HIGH/LOW signal)",
+    "compatibility": "All Microcontrollers",
+    "image_icon": "volume-2",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 29,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/5v-active-buzzer-module"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 35,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/5v-active-buzzer-module/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 30,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/5v-active-buzzer"
+      }
+    ]
+  },
+  {
+    "id": "breadboard-jumper-pack",
+    "name": "830-Point Solderless Breadboard + 65pc Jumper Wire Kit",
+    "category": "Prototyping",
+    "specs": "830 tie points (630 IC area + 200 power rails), ABS plastic, self-adhesive backing + M/M, M/F jumpers",
+    "compatibility": "Universal electronics prototyping",
+    "image_icon": "grid",
+    "stores": [
+      {
+        "seller": "QuartzComponents",
+        "price": 149,
+        "stock": "In Stock",
+        "delivery": "3-4 Days",
+        "url": "https://quartzcomponents.com/products/830-point-breadboard-with-jumper-wires"
+      },
+      {
+        "seller": "Robu.in",
+        "price": 169,
+        "stock": "In Stock",
+        "delivery": "2-3 Days",
+        "url": "https://robu.in/product/830-points-solderless-breadboard-and-jumper-wire-pack/"
+      },
+      {
+        "seller": "ElectronicsComp",
+        "price": 159,
+        "stock": "In Stock",
+        "delivery": "2-4 Days",
+        "url": "https://www.electronicscomp.com/breadboard-and-jumpers"
+      }
+    ]
+  }
+]

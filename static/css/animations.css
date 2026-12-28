@@ -1,0 +1,453 @@
+/* ══════════════════════════════════════════════════════════════════════════ */
+/* PROJECTFORGE AI - SUBTLE ANIMATIONS & MICRO-INTERACTIONS                   */
+/* Lightweight CSS layer; preserves all layouts, colors, and typography.      */
+/* ══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --dur-slow: 340ms;
+}
+
+/* ── Keyframes ── */
+@keyframes pfFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pfFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pfCardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pfBarGrow {
+  from { transform: scaleY(0.08); opacity: 0.4; }
+  to { transform: scaleY(1); opacity: 1; }
+}
+
+@keyframes pfGaugeDraw {
+  from { stroke-dashoffset: 164; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes pfCheckPop {
+  0% { transform: scale(0.82); }
+  55% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+
+@keyframes pfSoftFlash {
+  0% { box-shadow: 0 0 0 0 rgba(27, 28, 26, 0.14); }
+  50% { box-shadow: 0 0 0 4px rgba(27, 28, 26, 0.08); }
+  100% { box-shadow: 0 0 0 0 rgba(27, 28, 26, 0); }
+}
+
+@keyframes pfRowHighlight {
+  0% { background-color: #edf7f2; }
+  100% { background-color: transparent; }
+}
+
+@keyframes pfStatusSwap {
+  from { opacity: 0; transform: translateY(3px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pfLoadingPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+/* ── 1. Page Load & Smooth Navigation Transitions ── */
+.app-main {
+  animation: pfFadeIn 280ms var(--ease-out) both;
+  transition: opacity var(--dur-fast) var(--ease-smooth);
+}
+
+body.pf-nav-leaving .app-main {
+  opacity: 0;
+}
+
+.page-top-band-inner,
+.hero-band-inner,
+.dashboard-header-inner {
+  animation: pfFadeUp 300ms var(--ease-out) both;
+}
+
+.view.active {
+  animation: pfFadeIn 240ms var(--ease-out) both;
+}
+
+/* Home Hero Graphic One-Shot Entrance */
+.mini-bar {
+  transform-origin: bottom center;
+  animation: pfBarGrow 360ms var(--ease-out) both;
+}
+.mini-bar-group:nth-child(1) .mini-bar { animation-delay: 60ms; }
+.mini-bar-group:nth-child(2) .mini-bar { animation-delay: 110ms; }
+.mini-bar-group:nth-child(3) .mini-bar { animation-delay: 160ms; }
+.mini-bar-group:nth-child(4) .mini-bar { animation-delay: 210ms; }
+.mini-bar-group:nth-child(5) .mini-bar { animation-delay: 260ms; }
+
+.hero-gauge svg {
+  animation: pfFadeIn 340ms var(--ease-out) 120ms both;
+}
+
+/* ── 2. Scroll Reveal (One-Shot) ── */
+.pf-reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 320ms var(--ease-out), transform 320ms var(--ease-out);
+  transition-delay: var(--pf-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.pf-reveal.pf-revealed {
+  opacity: 1;
+  transform: translateY(0);
+  will-change: auto;
+}
+
+/* Dynamic Card Entrance Stagger */
+.pf-card-enter {
+  animation: pfCardEnter 280ms var(--ease-out) both;
+  animation-delay: var(--pf-delay, 0ms);
+}
+
+/* ── 3. Refined Hover Effects & Micro-Interactions ── */
+.preset-card,
+.pipeline-card,
+.feature-card,
+.mp-item-card,
+.local-store-card,
+.event-item-card,
+.ai-rec-item,
+.overview-card,
+.req-card,
+.market-card,
+.stat-item,
+.signal-flow-card,
+.checklist-item {
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-smooth),
+    background-color var(--dur-base) var(--ease-smooth),
+    box-shadow var(--dur-base) var(--ease-out);
+}
+
+.pipeline-card:hover,
+.feature-card:hover,
+.preset-card:hover,
+.mp-item-card:hover,
+.local-store-card:hover,
+.event-item-card:hover,
+.ai-rec-item:hover {
+  transform: translateY(-2px);
+}
+
+.overview-card:hover,
+.req-card:hover,
+.market-card:hover,
+.signal-flow-card:hover {
+  border-color: var(--border-color-light);
+  box-shadow: var(--shadow-xs);
+}
+
+.stat-item {
+  cursor: default;
+}
+.stat-item:hover {
+  border-color: var(--border-color-light);
+  background: rgba(255, 255, 255, 0.94);
+}
+
+/* Subtle Icon Micro-Animations */
+.preset-card svg,
+.stat-item svg,
+.feature-icon svg,
+.mp-icon-badge svg,
+.ai-rec-icon svg,
+.btn svg,
+.nav-link svg,
+.seller-nav-btn svg,
+.sidebar-item svg,
+.home-search-prompt svg {
+  transition: transform var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-smooth);
+}
+
+.nav-link:hover svg,
+.seller-nav-btn:hover svg,
+.sidebar-item:hover svg {
+  transform: translateX(2px);
+}
+
+.preset-card:hover .preset-price svg,
+.stat-item:hover svg,
+.btn:hover svg[data-lucide="arrow-right"] {
+  transform: translateX(3px);
+}
+
+.btn:hover svg[data-lucide="arrow-up-right"],
+.btn:hover svg[data-lucide="external-link"] {
+  transform: translate(2px, -2px);
+}
+
+.btn:hover svg[data-lucide="arrow-left"] {
+  transform: translateX(-2px);
+}
+
+.feature-card:hover .feature-icon svg,
+.mp-item-card:hover .mp-icon-badge svg,
+.events-ai-rec-banner:hover .ai-rec-icon svg {
+  transform: scale(1.06);
+}
+
+.home-search-prompt {
+  transition:
+    background-color var(--dur-fast) var(--ease-smooth),
+    color var(--dur-fast) var(--ease-smooth),
+    box-shadow var(--dur-fast) var(--ease-smooth);
+}
+.home-search-prompt:hover svg {
+  transform: scale(1.08);
+}
+
+/* Subtle Image Zoom Hover (for any img assets) */
+img {
+  transition: transform var(--dur-slow) var(--ease-out);
+}
+a:hover img,
+.card:hover img {
+  transform: scale(1.025);
+}
+
+/* ── 4. Buttons, Pills & Tactile Click Feedback ── */
+.btn,
+.mp-cat-btn,
+.ev-cat-btn,
+.circuit-tool-btn,
+.chk-box,
+.mobile-menu-btn,
+.preset-card,
+.nav-link,
+.seller-nav-btn,
+.sidebar-item {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn {
+  transition:
+    background-color var(--dur-fast) var(--ease-smooth),
+    border-color var(--dur-fast) var(--ease-smooth),
+    color var(--dur-fast) var(--ease-smooth),
+    box-shadow var(--dur-base) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+.btn:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.btn:active,
+.mp-cat-btn:active,
+.ev-cat-btn:active,
+.circuit-tool-btn:active,
+.mobile-menu-btn:active {
+  transform: scale(0.975);
+}
+
+.mp-cat-btn,
+.ev-cat-btn {
+  transition:
+    background-color var(--dur-fast) var(--ease-smooth),
+    border-color var(--dur-fast) var(--ease-smooth),
+    color var(--dur-fast) var(--ease-smooth),
+    transform var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-smooth);
+}
+
+.mp-cat-btn.active,
+.ev-cat-btn.active {
+  box-shadow: var(--shadow-xs);
+}
+
+.btn-primary.pf-btn-busy {
+  opacity: 0.85;
+  pointer-events: none;
+  animation: pfLoadingPulse 1.1s var(--ease-smooth) infinite;
+}
+
+/* ── 5. Form Field & Dropdown Micro-Interactions ── */
+.form-control {
+  transition:
+    border-color var(--dur-fast) var(--ease-smooth),
+    box-shadow var(--dur-base) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-smooth);
+}
+
+.form-control:hover:not(:focus) {
+  border-color: var(--border-color-light);
+}
+
+.form-control:focus {
+  border-color: var(--bg-dark);
+  box-shadow: 0 0 0 3px rgba(27, 28, 26, 0.08);
+}
+
+/* Subtle custom animated select caret affordance */
+select.form-control {
+  transition:
+    border-color var(--dur-fast) var(--ease-smooth),
+    box-shadow var(--dur-base) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+/* ── 6. Generator Loading State Polish ── */
+.loading-card {
+  animation: pfFadeUp 300ms var(--ease-out) both;
+}
+
+.loading-icon-wrapper {
+  animation: pfLoadingPulse 2s var(--ease-smooth) infinite;
+}
+
+.progress-bar-fill {
+  transition: width 350ms var(--ease-out);
+}
+
+.loader-stage {
+  transition: color var(--dur-base) var(--ease-smooth), transform var(--dur-base) var(--ease-out);
+}
+.loader-stage.active {
+  transform: translateX(3px);
+}
+.loader-stage.completed .stage-icon svg {
+  animation: pfCheckPop 260ms var(--ease-out) both;
+}
+
+.pf-status-swap {
+  animation: pfStatusSwap 220ms var(--ease-out) both;
+}
+
+/* ── 7. Blueprint Results & Checklist Feedback ── */
+#resultsView.active .dashboard-section {
+  animation: pfFadeUp 300ms var(--ease-out) both;
+  animation-delay: var(--pf-delay, 0ms);
+}
+
+.checklist-item.completed .chk-box.pf-check-pop {
+  animation: pfCheckPop 240ms var(--ease-out) both;
+}
+
+/* ── 8. Stores, Events & Seller Feedback ── */
+.pf-soft-flash {
+  animation: pfSoftFlash 420ms var(--ease-out) both;
+}
+
+.pf-row-highlight td {
+  animation: pfRowHighlight 1200ms var(--ease-out) both;
+}
+
+.stores-directory-grid .local-store-card,
+.marketplace-cards-grid .mp-item-card,
+.events-cards-grid .event-item-card,
+.ai-rec-grid .ai-rec-item {
+  will-change: auto;
+}
+
+/* Seller toast clear success/error states */
+.toast.success .toast-icon svg {
+  color: #5ec997 !important;
+}
+.toast.error .toast-icon svg {
+  color: #f48c84 !important;
+}
+
+/* ── 9. Modals & Toasts Smooth Transitions ── */
+.modal-overlay {
+  display: flex;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--dur-base) var(--ease-out), visibility var(--dur-base) var(--ease-out);
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.modal-card {
+  transform: translateY(8px) scale(0.97);
+  opacity: 0;
+  transition: transform var(--dur-base) var(--ease-out), opacity var(--dur-base) var(--ease-out);
+}
+
+.modal-overlay.active .modal-card {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.toast {
+  transition: opacity 240ms var(--ease-out), transform 240ms var(--ease-out);
+}
+
+.toast.show .toast-icon {
+  animation: pfCheckPop 260ms var(--ease-out) both;
+}
+
+/* Mobile Sidebar Smooth Transition */
+.sidebar-backdrop {
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--dur-base) var(--ease-out), visibility var(--dur-base) var(--ease-out);
+}
+.sidebar-backdrop.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Schematic subtle hover feedback */
+.circuit-wire {
+  transition: opacity var(--dur-fast) var(--ease-smooth), stroke-width var(--dur-fast) var(--ease-smooth);
+}
+.circuit-wire:hover {
+  opacity: 1;
+  stroke-width: 2.6;
+}
+
+/* ── 10. Reduced Motion Accessibility ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .pf-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

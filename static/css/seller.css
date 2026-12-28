@@ -1,0 +1,63 @@
+/* ══════════════════════════════════════════════════════════════════════════ */
+/* SELLER PORTAL - SCOPED LIGHT EDITORIAL STYLES                              */
+/* ══════════════════════════════════════════════════════════════════════════ */
+
+.seller-header {
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.seller-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  margin: 8px 0 6px;
+}
+
+.seller-header p {
+  margin: 0;
+  max-width: 640px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.seller-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.seller-form-card {
+  height: fit-content;
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border-divider);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: none;
+}
+
+.seller-inventory-card {
+  padding: 0;
+  overflow: hidden;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+}
+
+.seller-inventory-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-divider);
+}
+
+@media (max-width: 1024px) {
+  .seller-grid {
+    grid-template-columns: 1fr;
+  }
+}

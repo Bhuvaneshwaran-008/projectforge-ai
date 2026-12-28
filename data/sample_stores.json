@@ -1,0 +1,378 @@
+[
+  {
+    "id": "store-blr-01",
+    "store_name": "SP Road Microtronics Hub",
+    "city": "Bangalore",
+    "area": "SP Road (Sadarth Patrappa Rd)",
+    "pincode": "560002",
+    "address": "#42, Ground Floor, Electronics Complex, SP Road, Bengaluru, Karnataka",
+    "distance_km": 1.2,
+    "phone": "+91 98450 12345",
+    "rating": 4.8,
+    "review_count": 312,
+    "operating_hours": "10:30 AM - 8:30 PM (Mon-Sat)",
+    "last_updated": "Just now",
+    "inventory": [
+      {
+        "component_id": "esp32-devkit",
+        "component_name": "ESP32 DevKit V1",
+        "price": 385,
+        "stock": 55,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "arduino-uno-r3",
+        "component_name": "Arduino Uno R3 (CH340)",
+        "price": 380,
+        "stock": 60,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "hc-sr04",
+        "component_name": "HC-SR04 Ultrasonic Sensor",
+        "price": 60,
+        "stock": 120,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "oled-ssd1306",
+        "component_name": "0.96 inch I2C OLED Display",
+        "price": 170,
+        "stock": 35,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "sg90-servo",
+        "component_name": "SG90 Micro Servo Motor",
+        "price": 75,
+        "stock": 80,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "dht11",
+        "component_name": "DHT11 Temp & Humidity Sensor",
+        "price": 70,
+        "stock": 50,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "relay-5v-1ch",
+        "component_name": "5V 1-Channel Relay",
+        "price": 45,
+        "stock": 100,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "capacitive-soil",
+        "component_name": "Capacitive Soil Moisture Sensor",
+        "price": 55,
+        "stock": 40,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "active-buzzer",
+        "component_name": "5V Active Buzzer",
+        "price": 25,
+        "stock": 150,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "breadboard-jumper-pack",
+        "component_name": "830-Point Breadboard Kit",
+        "price": 130,
+        "stock": 40,
+        "status": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "store-blr-02",
+    "store_name": "TechFab Embedded Solutions",
+    "city": "Bangalore",
+    "area": "Koramangala 5th Block",
+    "pincode": "560095",
+    "address": "#18, 80 Feet Road, Near Sony World Signal, Koramangala, Bengaluru",
+    "distance_km": 4.5,
+    "phone": "+91 97412 88990",
+    "rating": 4.7,
+    "review_count": 184,
+    "operating_hours": "10:00 AM - 9:00 PM (Daily)",
+    "last_updated": "Today, 09:45 AM",
+    "inventory": [
+      {
+        "component_id": "esp32-devkit",
+        "component_name": "ESP32 DevKit V1",
+        "price": 420,
+        "stock": 25,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "raspberry-pi-4-4gb",
+        "component_name": "Raspberry Pi 4 Model B (4GB)",
+        "price": 5350,
+        "stock": 8,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "rc522-rfid",
+        "component_name": "RC522 RFID Kit",
+        "price": 130,
+        "stock": 18,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "mq-2",
+        "component_name": "MQ-2 Gas Sensor Module",
+        "price": 90,
+        "stock": 22,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "mpu6050",
+        "component_name": "MPU-6050 6-Axis Gyro",
+        "price": 110,
+        "stock": 15,
+        "status": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "store-chn-01",
+    "store_name": "Ritchie Street Silicon Components",
+    "city": "Chennai",
+    "area": "Ritchie Street (Mount Road)",
+    "pincode": "600002",
+    "address": "Shop #12, Meeran Sahib St, Narasingapuram, Ritchie St, Chennai, Tamil Nadu",
+    "distance_km": 2.1,
+    "phone": "+91 94440 45678",
+    "rating": 4.9,
+    "review_count": 420,
+    "operating_hours": "10:00 AM - 8:30 PM (Mon-Sat)",
+    "last_updated": "Today, 10:15 AM",
+    "inventory": [
+      {
+        "component_id": "esp32-devkit",
+        "component_name": "ESP32 DevKit V1",
+        "price": 395,
+        "stock": 50,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "arduino-uno-r3",
+        "component_name": "Arduino Uno R3",
+        "price": 390,
+        "stock": 80,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "hc-sr04",
+        "component_name": "HC-SR04 Ultrasonic Sensor",
+        "price": 58,
+        "stock": 150,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "oled-ssd1306",
+        "component_name": "0.96 inch I2C OLED Display",
+        "price": 165,
+        "stock": 40,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "sg90-servo",
+        "component_name": "SG90 Micro Servo Motor",
+        "price": 70,
+        "stock": 90,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "dht11",
+        "component_name": "DHT11 Temp & Humidity Sensor",
+        "price": 65,
+        "stock": 60,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "relay-5v-1ch",
+        "component_name": "5V 1-Channel Relay",
+        "price": 40,
+        "stock": 120,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "dc-water-pump",
+        "component_name": "Mini 5V Submersible Water Pump",
+        "price": 90,
+        "stock": 30,
+        "status": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "store-mum-01",
+    "store_name": "Lamington Tech Electronics Hub",
+    "city": "Mumbai",
+    "area": "Lamington Road (Grant Road)",
+    "pincode": "400007",
+    "address": "Building #5, Tara Temple Lane, Lamington Road, Grant Road East, Mumbai, Maharashtra",
+    "distance_km": 1.8,
+    "phone": "+91 98200 98765",
+    "rating": 4.8,
+    "review_count": 380,
+    "operating_hours": "10:30 AM - 8:00 PM (Mon-Sat)",
+    "last_updated": "Today, 11:00 AM",
+    "inventory": [
+      {
+        "component_id": "esp32-devkit",
+        "component_name": "ESP32 DevKit V1",
+        "price": 400,
+        "stock": 35,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "arduino-uno-r3",
+        "component_name": "Arduino Uno R3",
+        "price": 410,
+        "stock": 40,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "hc-sr04",
+        "component_name": "HC-SR04 Ultrasonic Sensor",
+        "price": 65,
+        "stock": 100,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "oled-ssd1306",
+        "component_name": "0.96 inch I2C OLED Display",
+        "price": 175,
+        "stock": 25,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "l298n-motor-driver",
+        "component_name": "L298N Motor Driver Module",
+        "price": 140,
+        "stock": 30,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "raspberry-pi-4-4gb",
+        "component_name": "Raspberry Pi 4 Model B (4GB)",
+        "price": 5400,
+        "stock": 5,
+        "status": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "store-del-01",
+    "store_name": "Nehru Place Robotics & Sensor Mart",
+    "city": "Delhi NCR",
+    "area": "Nehru Place",
+    "pincode": "110019",
+    "address": "G-14, Paras Cinema Complex, Nehru Place, New Delhi, Delhi",
+    "distance_km": 3.0,
+    "phone": "+91 98110 54321",
+    "rating": 4.7,
+    "review_count": 290,
+    "operating_hours": "11:00 AM - 8:00 PM (Mon-Sat)",
+    "last_updated": "Today, 10:40 AM",
+    "inventory": [
+      {
+        "component_id": "esp32-devkit",
+        "component_name": "ESP32 DevKit V1",
+        "price": 410,
+        "stock": 40,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "arduino-uno-r3",
+        "component_name": "Arduino Uno R3",
+        "price": 395,
+        "stock": 55,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "hc-sr04",
+        "component_name": "HC-SR04 Ultrasonic Sensor",
+        "price": 62,
+        "stock": 80,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "oled-ssd1306",
+        "component_name": "0.96 inch I2C OLED Display",
+        "price": 180,
+        "stock": 30,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "sg90-servo",
+        "component_name": "SG90 Micro Servo Motor",
+        "price": 80,
+        "stock": 60,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "mq-2",
+        "component_name": "MQ-2 Gas Sensor Module",
+        "price": 95,
+        "stock": 25,
+        "status": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "store-hyd-01",
+    "store_name": "Koti Electronics & Maker Components",
+    "city": "Hyderabad",
+    "area": "Koti / Bank Street",
+    "pincode": "500095",
+    "address": "#5-1-88, Gujarathi Galli, Koti, Hyderabad, Telangana",
+    "distance_km": 2.4,
+    "phone": "+91 98490 67890",
+    "rating": 4.8,
+    "review_count": 245,
+    "operating_hours": "10:00 AM - 8:30 PM (Mon-Sat)",
+    "last_updated": "Today, 11:30 AM",
+    "inventory": [
+      {
+        "component_id": "esp32-devkit",
+        "component_name": "ESP32 DevKit V1",
+        "price": 395,
+        "stock": 30,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "arduino-nano",
+        "component_name": "Arduino Nano V3",
+        "price": 205,
+        "stock": 50,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "hc-sr04",
+        "component_name": "HC-SR04 Ultrasonic Sensor",
+        "price": 59,
+        "stock": 90,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "dht11",
+        "component_name": "DHT11 Temp Sensor",
+        "price": 68,
+        "stock": 40,
+        "status": "In Stock"
+      },
+      {
+        "component_id": "relay-5v-1ch",
+        "component_name": "5V 1-Channel Relay",
+        "price": 42,
+        "stock": 80,
+        "status": "In Stock"
+      }
+    ]
+  }
+]
